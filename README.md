@@ -33,7 +33,6 @@
 
 按某种微妙的顺序排序。
 
-- [ ] bootstrap kiss
 - [ ] 完善 pie-rs 并发布
 - [ ] 制作 JMC 三篇 LISP 论文的中文翻译版本
 - [ ] 研究早期 LISP 的实现
@@ -92,6 +91,7 @@
 - 研究体验 [thunk-rs](https://github.com/felixmaker/thunk) 和 [OldWin](https://github.com/honsunrise/oldwin)，~~写英语文章~~推广它们 [link](https://news.ycombinator.com/item?id=45095002)
 - 实现类似 lil-gui 但不用 DOM 而使用后端绘制的 JavaScript GUI 库: [ili-gui](https://github.com/chirsz-ever/deno-webgpu-window-demos/blob/4bf8eddbb8be66c6e430d7576b61fe4a741ed981/threejs/polyfill/ili-gui.ts)
 - 写作：考证猫里奥的相关历史 [link](https://chirsz.cc/blog/2026-05/cat-mario-history.html)
+- bootstrap kiss：使用 [kiss-bootstrap](https://codeberg.org/kiss-community/maintainer-utils/src/branch/master/kiss-bootstrap)
  
 ## 已废弃
 
