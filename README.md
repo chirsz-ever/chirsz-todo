@@ -42,7 +42,6 @@
   - [ ] 基于 deno 实现一个类似 [LÖVE](https://love2d.org/) 或者 [LÖVR](https://lovr.org/) 的框架
 - [ ] 给 fcitx5 写一个 TUI 前端
 - [ ] 复刻 BGI Demo
-- [ ] 研究文鼎楷体的历史
 - [ ] 基于 wlroots 在 MacOS 上实现一个 Wayland 合成器
   - [ ] 将 Homebrew 的 [libxkbcommon](https://formulae.brew.sh/formula/libxkbcommon) 拆分出独立的 libxkbcommon-x11 包
   - [ ] 实现 wayland 在 MacOS 运行 foot 和输入法
@@ -92,6 +91,7 @@
 - 实现类似 lil-gui 但不用 DOM 而使用后端绘制的 JavaScript GUI 库: [ili-gui](https://github.com/chirsz-ever/deno-webgpu-window-demos/blob/4bf8eddbb8be66c6e430d7576b61fe4a741ed981/threejs/polyfill/ili-gui.ts)
 - 写作：考证猫里奥的相关历史 [link](https://chirsz.cc/blog/2026-05/cat-mario-history.html)
 - bootstrap kiss：使用 [kiss-bootstrap](https://codeberg.org/kiss-community/maintainer-utils/src/branch/master/kiss-bootstrap)
+- 研究文鼎楷体的历史：[文鼎（Arphic）字体与 AR PL 系列的来龙去脉](https://zhuanlan.zhihu.com/p/2119866360390074452)
  
 ## 已废弃
 
