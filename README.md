@@ -40,7 +40,6 @@
 - [ ] 用 deno FFI 实现纯 JavaScript 的 GUI 库
   - [ ] 实现 WebAssembly 通过 Deno FFI 或者 Node FFI 调用系统原生库，以支持将 glfw 等编译到 WebAssembly
   - [ ] 基于 deno 实现一个类似 [LÖVE](https://love2d.org/) 或者 [LÖVR](https://lovr.org/) 的框架
-- [ ] 复刻 BGI Demo
 - [ ] 基于 wlroots 在 MacOS 上实现一个 Wayland 合成器
   - [ ] 将 Homebrew 的 [libxkbcommon](https://formulae.brew.sh/formula/libxkbcommon) 拆分出独立的 libxkbcommon-x11 包
   - [ ] 实现 wayland 在 MacOS 运行 foot 和输入法
@@ -92,6 +91,7 @@
 - bootstrap kiss：使用 [kiss-bootstrap](https://codeberg.org/kiss-community/maintainer-utils/src/branch/master/kiss-bootstrap)
 - 研究文鼎楷体的历史：[文鼎（Arphic）字体与 AR PL 系列的来龙去脉](https://zhuanlan.zhihu.com/p/2119866360390074452)
 - 给 fcitx5 写一个 TUI 前端：<https://github.com/chirsz-ever/fcitx5-tui>
+- 复刻 BGI Demo: <https://github.com/chirsz-ever/bgi-raylib>
 
 ## 已废弃
 
